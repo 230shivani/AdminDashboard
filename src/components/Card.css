@@ -1,0 +1,35 @@
+.card-box {
+  padding: 28px;
+  border-radius: 18px;
+
+  /* BEAUTIFUL GRADIENT */
+  background: linear-gradient(135deg, var(--c1), var(--c2));
+
+  /* PREMIUM SHADOW */
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 130px;
+
+  transition: 0.35s ease;
+  cursor: pointer;
+}
+
+.card-box:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+}
+
+.card-number {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.card-label {
+  font-size: 16px;
+  opacity: 0.95;
+}
